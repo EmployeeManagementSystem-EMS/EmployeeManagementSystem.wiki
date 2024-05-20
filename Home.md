@@ -4,6 +4,7 @@ Welcome to the EmployeeManagementSystem wiki!
 
 ## Week 1: Requirement Gathering Analysis
 * [Project Backlog](https://github.com/orgs/EmployeeManagementSystem-EMS/projects/1/views/1)
+* [SRS](https://github.com/EmployeeManagementSystem-EMS/EMS/wiki/System-Requirement-Specifications)
 
 ## Week 2-3: Design and development of frontend and backend modules
 
