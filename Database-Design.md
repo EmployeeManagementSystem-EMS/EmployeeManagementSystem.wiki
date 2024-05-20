@@ -1,7 +1,7 @@
 ## The schema for the database would be as follows:
 
-**Employee Table: Stores information about employees.**
-**User Table: Stores user credentials for authentication.**
+## **Employee Table: Stores information about employees.**
+## **User Table: Stores user credentials for authentication.**
 
 ### **Employee Table:**
 * Employee ID (Primary Key)
