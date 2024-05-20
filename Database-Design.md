@@ -17,12 +17,12 @@
 * Password
 
 ### **Data Dictionary:**
-* Employee ID: Unique identifier for each employee.
-* First Name: Employee's first name.
-* Last Name: Employee's last name.
-* Email: Employee's email address.
-* Phone Number: Employee's contact number.
-* Position: Employee's job title.
-* Date of Birth: Employee’s date of birth
-* Department: Department to which the employee belongs.
-* Joining Date: Date when the employee joined the organization.
+* **Employee ID:** Unique identifier for each employee.
+* **First Name:** Employee's first name.
+* **Last Name:** Employee's last name.
+* **Email:** Employee's email address.
+* **Phone Number:** Employee's contact number.
+* **Position:** Employee's job title.
+* **Date of Birth:** Employee’s date of birth
+* **Department:** Department to which the employee belongs.
+* **Joining Date:** Date when the employee joined the organization.
