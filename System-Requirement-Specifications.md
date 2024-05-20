@@ -16,7 +16,7 @@
 * Admin Use Cases: Manage employees, view employee details, update employee information, delete employee records.
 * Employee Use Cases: View own details, update personal information.
 
-## **System Architecture **
+## **System Architecture**
 * **Frontend**: Angular framework for the user interface.
 * **Backend**: Spring Boot application handling business logic and data management.
 * **Database**: PostgreSQL for storing employee data.
