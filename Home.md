@@ -6,6 +6,7 @@ Welcome to the EmployeeManagementSystem wiki!
 * [Project Backlog](https://github.com/orgs/EmployeeManagementSystem-EMS/projects/1/views/1)
 * [SRS](https://github.com/EmployeeManagementSystem-EMS/EMS/wiki/System-Requirement-Specifications)
 * [Database design](https://github.com/EmployeeManagementSystem-EMS/EMS/wiki/Database-Design)
+* [Week To-Dos](https://github.com/EmployeeManagementSystem-EMS/EmployeeManagementSystem/wiki/Week-To%E2%80%90Dos)
 
 ## Week 2-3: Design and development of frontend and backend modules
 * [Project Workflow](https://github.com/EmployeeManagementSystem-EMS/EmployeeManagementSystem/wiki/Project-Workflow)
