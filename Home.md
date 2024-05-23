@@ -8,6 +8,7 @@ Welcome to the EmployeeManagementSystem wiki!
 * [Database design](https://github.com/EmployeeManagementSystem-EMS/EMS/wiki/Database-Design)
 
 ## Week 2-3: Design and development of frontend and backend modules
+* [Project Workflow](https://github.com/EmployeeManagementSystem-EMS/EmployeeManagementSystem/wiki/Project-Workflow)
 
 ## Week 3-4: Integration and testing phase
 
