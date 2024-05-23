@@ -10,7 +10,7 @@
 
 ## Work Flow
 
-##                    Angular                                        Spring Boot      
+>                                  Angular                                         Spring Boot      
 
->   View Templates <-> Components -> Services  <------>   Spring REST controller    Spring data JPA    <------>    PostgreSQL
+>           View Templates <--> Components -> Services  <------>   Spring REST controller    Spring data JPA    <------>    PostgreSQL
                      
