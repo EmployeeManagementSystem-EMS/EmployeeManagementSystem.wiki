@@ -11,6 +11,5 @@
 ## Work Flow
 
 >                                  Angular                                         Spring Boot      
-
 >           View Templates <--> Components -> Services  <------>   Spring REST controller    Spring data JPA    <------>    PostgreSQL
                      
