@@ -3,7 +3,7 @@
 - [x] Angular 
 - [x] PostgreSQL
 - [x] JDK
-- [ ] Spring Tool Suite 4
+- [x] Spring Tool Suite 4
 
 
 ## Skills to learn:
