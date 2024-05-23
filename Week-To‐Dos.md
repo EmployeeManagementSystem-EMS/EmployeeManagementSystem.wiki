@@ -10,3 +10,4 @@
 
 - [x] How angular works
 - [ ] How spring boot works
+- [ ] Integrating postgreSQL with backend
