@@ -1,12 +1,12 @@
 ## Install the following:
 
-- [ ] Angular 
-- [ ] PostgreSQL
-- [ ] JDK
+- [x] Angular 
+- [x] PostgreSQL
+- [x] JDK
 - [ ] Spring Tool Suite
 
 
 ## Skills to learn:
 
-- [ ] How angular works
+- [x] How angular works
 - [ ] How spring boot works
