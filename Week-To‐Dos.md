@@ -6,7 +6,7 @@
 - [x] Spring Tool Suite 4
 
 
-## Skills to learn:
+## Get Familiar with:
 
 - [x] How angular works
 - [ ] How spring boot works
