@@ -2,6 +2,8 @@ Welcome to the EmployeeManagementSystem wiki!
 
 # Project Breakdown
 
+## [Questions to ask!](https://github.com/EmployeeManagementSystem-EMS/EmployeeManagementSystem/wiki/Questions-to-ask!!)
+
 ## Week 1: Requirement Gathering Analysis
 * [Project Backlog](https://github.com/orgs/EmployeeManagementSystem-EMS/projects/1/views/1)
 * [SRS](https://github.com/EmployeeManagementSystem-EMS/EMS/wiki/System-Requirement-Specifications)
