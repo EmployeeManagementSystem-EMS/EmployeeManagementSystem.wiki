@@ -13,6 +13,7 @@ Welcome to the EmployeeManagementSystem wiki!
 ## Week 2-3: Design and development of frontend and backend modules
 * [Project Workflow](https://github.com/EmployeeManagementSystem-EMS/EmployeeManagementSystem/wiki/Project-Workflow)
 * [Angular Component Design](https://github.com/EmployeeManagementSystem-EMS/EmployeeManagementSystem/wiki/Angular-Component-Design)
+* [Problems Encountered](https://github.com/EmployeeManagementSystem-EMS/EmployeeManagementSystem/wiki/Issues-Faced)
 
 ## Week 3-4: Integration and testing phase
 
