@@ -10,3 +10,10 @@
 * and to add this line @CrossOrigin(origins = "http://localhost:4200") above the controller class head.
 
 
+- [ ] Inquire about where the registration details go? (whether the create employee page or a separate page)
+
+- [ ] Making it such a way that users can access the different routes using the URL and can only access it after logging in.
+
+- [ ] Every time I refresh after logging in, the table becomes empty.
+
+
