@@ -1,0 +1,4 @@
+- [x] Get the login to work
+- [ ] RouteGuard the other components so it cant be accessed until logged in
+- [x] Split the functionality between admin and employee
+- [ ] Make it look nicer
