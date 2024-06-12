@@ -5,4 +5,4 @@
 - [x] Place the username and password in sign up page
 - [x] Fix the nav bar link for employee list component 
 - [x] Error handling
-   * Took help of chatgpt to get the form validation to work
+  * Took help of chatgpt to get the form validation to work
