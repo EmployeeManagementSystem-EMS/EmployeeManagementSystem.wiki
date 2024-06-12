@@ -16,6 +16,7 @@ Welcome to the EmployeeManagementSystem wiki!
 * [Problems Encountered](https://github.com/EmployeeManagementSystem-EMS/EmployeeManagementSystem/wiki/Issues-Faced)
 
 ## Week 3-4: Integration and testing phase
+* [Things left to do](https://github.com/EmployeeManagementSystem-EMS/EmployeeManagementSystem/wiki/Things-Left-To-Do)
 
 ## Week 5: Deployment and user training
 
