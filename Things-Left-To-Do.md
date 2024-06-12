@@ -2,5 +2,6 @@
 - [x] RouteGuard the other components so it cannot be accessed until logged in
 - [x] Split the functionality between admin and employee
 - [ ] Make it look nicer
-- [x] place the username and password in sign up page
-- [ ] fix the nav bar link for employee list component 
+- [x] Place the username and password in sign up page
+- [x] Fix the nav bar link for employee list component 
+- [ ] Error handling
