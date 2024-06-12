@@ -6,3 +6,4 @@
 - [x] Fix the nav bar link for employee list component 
 - [x] Error handling
   * Took help of chatgpt to get the form validation to work
+- [ ] More specific error handling like for emails and phone numbers
