@@ -1,5 +1,5 @@
 - [x] Get the login to work
-- [ ] RouteGuard the other components so it cannot be accessed until logged in
+- [x] RouteGuard the other components so it cannot be accessed until logged in
 - [x] Split the functionality between admin and employee
 - [ ] Make it look nicer
 - [x] place the username and password in sign up page
