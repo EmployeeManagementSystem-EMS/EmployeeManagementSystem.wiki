@@ -4,4 +4,5 @@
 - [ ] Make it look nicer
 - [x] Place the username and password in sign up page
 - [x] Fix the nav bar link for employee list component 
-- [ ] Error handling
+- [x] Error handling
+   * Took help of chatgpt to get the form validation to work
