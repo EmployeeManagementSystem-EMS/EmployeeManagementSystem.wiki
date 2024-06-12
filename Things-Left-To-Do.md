@@ -3,3 +3,4 @@
 - [x] Split the functionality between admin and employee
 - [ ] Make it look nicer
 - [x] place the username and password in sign up page
+- [ ] fix the nav bar link for employee list component 
